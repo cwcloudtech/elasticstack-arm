@@ -13,7 +13,8 @@ check:
   tags:
     - mirror
 
-elastalert-arm:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.elastalert-arm:
   stage: publish
   script:
     - setsid ./ci/docker-deliver.sh "arm" "elastalert" "1.2"
@@ -25,7 +26,8 @@ elastalert-arm:
   tags:
     - buildarm
 
-elasticsearch-arm:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.elasticsearch-arm:
   stage: publish
   script:
     - setsid ./ci/docker-deliver.sh "arm" "elasticsearch" "7.16.1" "1.13"
@@ -37,7 +39,8 @@ elasticsearch-arm:
   tags:
     - buildarm
 
-kibana-arm:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.kibana-arm:
   stage: publish
   script:
     - setsid ./ci/docker-deliver.sh "arm" "kibana" "7.16.1" "1.7"
